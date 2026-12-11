@@ -1,0 +1,5 @@
+﻿模型,N,R2,m_estation,m_estation_se,x_broadband_rate,x_broadband_rate_se,x_dist_county,x_dist_county_se,m_onlineshop,m_onlineshop_se,x_express_home,x_express_home_se,c_pop_resident,c_pop_resident_se,c_poor_village,c_poor_village_se,c_terrain,c_terrain_se,c_suburb,c_suburb_se
+(1) 仅M,303,0.0,0.0106,(0.0833),,,,,,,,,,,,,,,,
+(2) 仅X,296,0.088,,,0.3799***,(0.0913),-0.0091*,(0.0049),,,,,,,,,,,,
+(3) X+M,296,0.088,-0.0046,(0.0810),0.3806***,(0.0883),-0.0091*,(0.0049),,,,,,,,,,,,
+(4) 全模型,296,0.134,-0.0429,(0.0766),0.2959***,(0.0926),-0.0058,(0.0052),0.2096***,(0.0801),-0.0445,(0.0380),-0.0000,(0.0000),-0.1159,(0.1247),-0.1034***,(0.0359),-0.1560*,(0.0873)
